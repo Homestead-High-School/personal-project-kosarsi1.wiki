@@ -6,3 +6,4 @@ Welcome to Siddharth Kosaraju's Personal Interest Project!
 |  0  | [Table Of Contents](https://github.com/Homestead-High-School/personal-project-kosarsi1/wiki#table-of-contents)  |
 |  1  |  [Finishing read and write methods of 20 questions](https://github.com/Homestead-High-School/personal-project-kosarsi1/blob/main/QuestionsGame.java)  |
 |  2  | [Finished askQuestions method, and tested and debugged 20 questions lab](https://drive.google.com/file/d/1GANzUrW3ZoEWHkgY3fdX-BtH5OVrRz1l/view?usp=sharing) |
+|  3  | [Read Huffman Coding lab and set it up](https://courses.cs.washington.edu/courses/cse143/22wi/homework.shtml) |
