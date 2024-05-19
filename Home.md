@@ -9,4 +9,6 @@ Welcome to Siddharth Kosaraju's Personal Interest Project!
 |  3  | [Read and set up Huffman Coding lab](https://courses.cs.washington.edu/courses/cse143/22wi/homework.shtml) |
 |  4  | [Learned about Comparable objects, Priority Queues, and implemented the HuffmanNode class and HuffmanTree constructor](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
 |  5  | [Fixed constructor for HuffmanTree and wrote write method](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  6  | [Wrote second constructor for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  7  | [Finished decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
  
