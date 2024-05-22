@@ -11,6 +11,10 @@ Welcome to Siddharth Kosaraju's Personal Interest Project!
 |  5  | [Wrote first HuffmanTree constructor](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
 |  6  | [Fixed constructor for HuffmanTree and wrote write method](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
 |  7  | [Wrote second constructor for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
-|  8  | [Started decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  8  | [Started decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) | 
 |  9  | [Fixed and debugged decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  10  | [Wrote assign method for HuffmanTree2](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman)) |
+|  11  | [Started writeHeader method for HuffmanTree2](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  12  | [Finished writeHeader method and started third constructor for HuffmanTree2](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  13  | [Finished third constructor for HuffmanTree2 and tested encoding and decoding](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
  
