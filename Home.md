@@ -11,5 +11,6 @@ Welcome to Siddharth Kosaraju's Personal Interest Project!
 |  5  | [Wrote first HuffmanTree constructor](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
 |  6  | [Fixed constructor for HuffmanTree and wrote write method](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
 |  7  | [Wrote second constructor for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
-|  8  | [Finished decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  8  | [Started decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
+|  9  | [Fixed and debugged decode method for HuffmanTree](https://github.com/Homestead-High-School/personal-project-kosarsi1/tree/main/Huffman) |
  
